@@ -1,0 +1,59 @@
+{
+ "nodes": [
+  {
+   "id": "n1",
+   "type": "file",
+   "file": "06 - Gouvernance/Decisions/DEC-001 - Cibler les PME de services.md",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 200
+  },
+  {
+   "id": "n2",
+   "type": "file",
+   "file": "06 - Gouvernance/Hypotheses/HYP-001 - Les PME paieront 30 euros par mois.md",
+   "x": 460,
+   "y": 0,
+   "width": 360,
+   "height": 200
+  },
+  {
+   "id": "n3",
+   "type": "file",
+   "file": "07 - Execution/ACT-001 - Mener 10 entretiens clients.md",
+   "x": 230,
+   "y": 300,
+   "width": 360,
+   "height": 200
+  },
+  {
+   "id": "n4",
+   "type": "text",
+   "text": "# Carte stratégique (exemple)\nDécision → hypothèse à tester → action.",
+   "x": -460,
+   "y": 0,
+   "width": 360,
+   "height": 160
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "fromNode": "n1",
+   "toNode": "n2",
+   "label": "repose sur"
+  },
+  {
+   "id": "e2",
+   "fromNode": "n2",
+   "toNode": "n3",
+   "label": "testée par"
+  },
+  {
+   "id": "e3",
+   "fromNode": "n4",
+   "toNode": "n1"
+  }
+ ]
+}

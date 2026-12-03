@@ -1,0 +1,6 @@
+.obsidian/
+.trash/
+.DS_Store
+__pycache__/
+*.pyc
+09 - Revues/Rapport audit automatique.md
